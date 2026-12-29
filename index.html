@@ -1,198 +1,65 @@
-
-
-
-
-
-
-
-<!DOCTYPE html>
-<html lang="ht">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Kesyon ak repons sou SENORAX ak seminè gratis CRÉER AVEC AI.">
-<title>SENORAX | Kesyon ak Repons</title>
-<style>
-:root{--ink:#171717;--muted:#686868;--paper:#f6f6f4;--white:#fff;--red:#c62828;--gold:#c6a45a;--line:#e7e5e0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-header{background:#111;color:#fff;padding:46px 20px 40px;position:relative;overflow:hidden}
-header:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
-.wrap{width:min(1050px,calc(100% - 32px));margin:auto;position:relative;z-index:1}
-.brand{font-size:13px;letter-spacing:5px;color:#e7c879;font-weight:800}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:14px 0 12px;max-width:720px}
-header p{color:#d1d1d1;max-width:650px;margin:0;font-size:16px}
-.tag{display:inline-block;margin-top:20px;padding:7px 12px;border:1px solid #ffffff35;border-radius:30px;color:#f2d88e;font-size:12px;letter-spacing:1px}
-main{padding:30px 0 60px}
-.intro{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:-3px;box-shadow:0 8px 30px #00000008}
-.intro h2{margin:0 0 7px;font-size:21px}.intro p{margin:0;color:var(--muted)}
-.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 30px}
-.link-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;text-decoration:none;color:var(--ink);transition:.2s;display:block}
-.link-card:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 25px #0000000c}
-.link-card .num{color:var(--red);font-weight:800;font-size:12px;letter-spacing:1px}
-.link-card strong{display:block;margin:6px 0 3px;font-size:16px}
-.link-card span:last-child{font-size:13px;color:var(--muted)}
-.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:24px 0 14px}
-input[type=search]{flex:1;min-width:220px;padding:14px 16px;border:1px solid #d9d7d1;border-radius:12px;background:#fff;font-size:15px;outline:none}
-input[type=search]:focus{border-color:var(--gold);box-shadow:0 0 0 3px #c6a45a22}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.filter{border:1px solid #ddd9d0;background:#fff;color:#333;border-radius:30px;padding:9px 13px;font-size:13px;cursor:pointer}
-.filter.active{background:#171717;color:#fff;border-color:#171717}
-.count{color:var(--muted);font-size:13px;margin:12px 2px}
-.section-title{font-size:20px;margin:28px 0 12px}
-.faq{display:grid;gap:10px}
-details{background:#fff;border:1px solid var(--line);border-radius:13px;padding:0 17px}
-details[open]{border-color:#d4c08f;box-shadow:0 5px 18px #00000008}
-summary{cursor:pointer;list-style:none;padding:17px 28px 17px 0;font-weight:700;position:relative}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";position:absolute;right:0;top:13px;font-size:24px;color:var(--red);font-weight:400}
-details[open] summary:after{content:"−"}
-.answer{padding:0 0 17px;color:#555}
-.answer p{margin:0}
-footer{background:#111;color:#ccc;padding:26px 16px;text-align:center;font-size:13px}
-footer strong{color:#e7c879;letter-spacing:2px}
-@media(max-width:720px){.links{grid-template-columns:1fr}.link-card{padding:15px}header{padding-top:36px}.wrap{width:min(100% - 24px,1050px)}}
-
-.profile{display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:18px 0 22px}
-.profile-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:13px;background:#f1f1ef}
-.profile-kicker{font-size:12px;letter-spacing:2px;color:#a17e35;font-weight:800;text-transform:uppercase}
-.profile h2{font-size:25px;line-height:1.2;margin:7px 0}
-.profile p{margin:7px 0;color:var(--muted)}
-.profile .role{font-weight:700;color:#222}
-@media(max-width:600px){.profile{grid-template-columns:110px 1fr;gap:14px;padding:14px}.profile h2{font-size:19px}.profile p{font-size:14px}}
-
-</style>
-</head>
-<body>
-<header>
-  <div class="wrap">
-    <div class="brand">SENORAX</div>
-    <h1>Kesyon ak Repons</h1>
-    <p>Tout sa ou bezwen konprann sou SENORAX ak seminè gratis CRÉER AVEC AI a, nan yon sèl kote.</p>
-    <div class="tag">ENFÒMASYON • ORYANTASYON • TEKNOLOJI</div>
-  </div>
-</header>
-<main class="wrap">
-
-  <section class="profile" aria-label="Prezantasyon Coach Frédérique">
-    <img class="profile-photo" src="data:image/webp;base64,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" alt="Pòtrè Coach Frédérique Senelouis">
-    <div>
-      <div class="profile-kicker">Moun ki dèyè SENORAX</div>
-      <h2>Coach Frédérique Senelouis</h2>
-      <p class="role">Fondatè SENORAX · Direktè Jeneral Akademi</p>
-      <p>Mwen kreye SENORAX pou pataje konesans, rann aprantisaj teknoloji pi aksesib, epi ede plis moun dekouvri sa yo kapab reyalize ak zouti dijital ak entèlijans atifisyèl.</p>
-    </div>
-  </section>
-
-  <section class="intro">
-    <h2>Byenveni!</h2>
-    <p>Ou gen kesyon sou seminè a oswa sou SENORAX? Chèche kesyon ou a, oswa klike sou youn nan kesyon ki anba yo pou li repons lan. Si ou bezwen plis detay, sèvi ak lyen ofisyèl yo.</p>
-  </section>
-
-<h2 class="section-title">Jwenn repons ou</h2>
-  <div class="tools">
-    <input id="search" type="search" placeholder="Ekri yon mo oswa yon kesyon..." aria-label="Chèche kesyon">
-  </div>
-  <div class="filters" id="filters">
-    <button class="filter active" data-category="tout">Tout kesyon</button>
-    <button class="filter" data-category="senorax">SENORAX</button>
-    <button class="filter" data-category="seminè">Seminè a</button>
-    <button class="filter" data-category="patisipasyon">Patisipasyon</button>
-    <button class="filter" data-category="aprantisaj">Sa w ap aprann</button>
-  </div>
-  <div class="count" id="count" aria-live="polite">35 kesyon</div>
-  <div class="faq" id="faq">
-    <details data-category="senorax"><summary>1. Kisa SENORAX ye?</summary><div class="answer"><p>SENORAX se platfòm pèsonèl Coach Frédérique kote li mete fòmasyon, aktivite ak resous pou ede moun aprann epi devlope kapasite yo, sitou nan teknoloji ak kreyasyon dijital.</p></div></details>
-    <details data-category="senorax"><summary>2. Ki moun ki kreye SENORAX?</summary><div class="answer"><p>SENORAX se yon inisyativ Coach Frédérique Senelouis. Li mete eksperyans, konesans ak vizyon li ansanm pou prepare fòmasyon ak resous ki ka ede moun konprann teknoloji epi sèvi ak zouti dijital yo avèk plis konfyans.</p></div></details>
-    <details data-category="senorax"><summary>3. Poukisa SENORAX egziste?</summary><div class="answer"><p>Objektif SENORAX se pataje konesans ki itil, rann aprantisaj dijital pi aksesib, epi ede moun devlope kapasite yo. Nou vle moun pa sèlman tande pale de teknoloji, men konprann kijan pou yo sèvi avè l nan pwojè, travay oswa aktivite pa yo.</p></div></details>
-    <details data-category="senorax"><summary>4. Èske SENORAX se yon lekòl oswa yon platfòm?</summary><div class="answer"><p>SENORAX se mak ak platfòm Coach Frédérique. Li prezante fòmasyon li yo, aktivite li yo ak lòt resous. Gen kèk fòmasyon ki ka fèt sou lòt sèvis aprantisaj sou entènèt.</p></div></details>
-    <details data-category="senorax"><summary>5. Ki kalite fòmasyon SENORAX pwopoze?</summary><div class="answer"><p>SENORAX ap devlope fòmasyon nan domèn teknoloji, entèlijans atifisyèl, kreyasyon kontni ak lòt konpetans dijital.</p></div></details>
-    <details data-category="senorax"><summary>6. Èske mwen oblije deja konn teknoloji pou m dekouvri SENORAX?</summary><div class="answer"><p>Non. Ou ka kòmanse dekouvri SENORAX menm si ou se yon debutan. Chwazi enfòmasyon oswa fòmasyon ki koresponn ak nivo ou.</p></div></details>
-    <details data-category="senorax"><summary>7. Kijan mwen ka dekouvri platfòm SENORAX la?</summary><div class="answer"><p>Klike sou lyen “Dekouvri SENORAX” ki nan paj sa a pou vizite platfòm nan epi wè enfòmasyon ki disponib yo.</p></div></details>
-
-    <details data-category="seminè"><summary>8. Kisa seminè CRÉER AVEC AI a ye?</summary><div class="answer"><p>CRÉER AVEC AI se yon seminè gratis SENORAX òganize pou fè piblik la dekouvri fason entèlijans atifisyèl kapab sèvi kòm yon zouti kreyasyon. Pandan rankont lan, patisipan yo ap dekouvri egzanp ak demonstrasyon sou foto, afich piblisite ak videyo.</p></div></details>
-    <details data-category="seminè"><summary>9. Èske seminè a gratis?</summary><div class="answer"><p>Wi. Seminè CRÉER AVEC AI sa a gratis pou moun ki enterese patisipe.</p></div></details>
-    <details data-category="seminè"><summary>10. Ki dat seminè a ap fèt?</summary><div class="answer"><p>Dat ki prevwa pou seminè a se dimanch 27 desanm 2026. Make dat la nan kalandriye ou, epi swiv gwoup WhatsApp la pou resevwa rapèl ak dènye enfòmasyon òganizatè yo.</p></div></details>
-    <details data-category="seminè"><summary>11. A ki lè seminè a ap kòmanse?</summary><div class="answer"><p>Seminè a pwograme pou kòmanse a 3:00 nan apremidi, dapre lè Repiblik Dominikèn. Si ou nan yon lòt peyi, lè lokal ou ka diferan. Verifye lè peyi ou epi konekte kèk minit anvan pou ou pare lè prezantasyon an kòmanse.</p></div></details>
-    <details data-category="seminè"><summary>12. Ki kote seminè a ap fèt?</summary><div class="answer"><p>Seminè a ap fèt sou entènèt, atravè Google Meet. Ou pa bezwen deplase pou patisipe.</p></div></details>
-    <details data-category="seminè"><summary>13. Èske se Zoom oswa Google Meet?</summary><div class="answer"><p>Se Google Meet ki prevwa pou seminè sa a. Swiv anons ofisyèl yo nan gwoup WhatsApp la pou enfòmasyon sou aksè a.</p></div></details>
-    <details data-category="seminè"><summary>14. Ki moun ki ka patisipe nan seminè a?</summary><div class="answer"><p>Tout moun ki enterese nan teknoloji, entèlijans atifisyèl, kreyasyon imaj, afich ak videyo kapab patisipe.</p></div></details>
-    <details data-category="seminè"><summary>15. Èske seminè a rezève pou moun ki deja konn AI?</summary><div class="answer"><p>Non. Seminè a fèt pou ede moun dekouvri posiblite AI. Ou pa bezwen prezante tèt ou kòm yon ekspè pou vin aprann.</p></div></details>
-    <details data-category="seminè"><summary>16. Ki objektif prensipal seminè a?</summary><div class="answer"><p>Objektif la se fè patisipan yo dekouvri fason pratik pou sèvi ak AI nan kreyasyon vizyèl ak kontni dijital.</p></div></details>
-    <details data-category="seminè"><summary>17. Kijan mwen ka jwenn plis enfòmasyon sou seminè a?</summary><div class="answer"><p>Ou ka antre nan gwoup WhatsApp ofisyèl la oswa vizite paj prezantasyon seminè a. De lyen sa yo parèt anlè paj la.</p></div></details>
-
-    <details data-category="patisipasyon"><summary>18. Kijan mwen ka patisipe nan seminè a?</summary><div class="answer"><p>Kòmanse pa antre nan gwoup WhatsApp ofisyèl la. Swiv enfòmasyon òganizatè yo pataje pou konnen etap pou konekte nan Google Meet.</p></div></details>
-    <details data-category="patisipasyon"><summary>19. Èske mwen bezwen enskri?</summary><div class="answer"><p>Swiv enstriksyon ki sou paj ofisyèl seminè a ak nan gwoup WhatsApp la. Se la òganizatè yo ap pataje fason pou konfime patisipasyon ou.</p></div></details>
-    <details data-category="patisipasyon"><summary>20. Ki kote m ap jwenn lyen Google Meet la?</summary><div class="answer"><p>Swiv mesaj ak anons ki parèt nan gwoup WhatsApp ofisyèl la. Se la y ap pataje enfòmasyon koneksyon pou seminè a.</p></div></details>
-    <details data-category="patisipasyon"><summary>21. Èske mwen ka patisipe ak telefòn mwen?</summary><div class="answer"><p>Wi. Ou kapab suiv seminè a sou telefòn entèlijan ou. Sa ki pi enpòtan se gen yon koneksyon entènèt ki estab epi klike sou lyen Google Meet òganizatè yo pataje nan gwoup WhatsApp la.</p></div></details>
-    <details data-category="patisipasyon"><summary>22. Èske mwen bezwen yon òdinatè?</summary><div class="answer"><p>Non. Yon telefòn entèlijan kapab sifi pou suiv seminè a. Yon òdinatè ka bay plis konfò, men li pa obligatwa.</p></div></details>
-    <details data-category="patisipasyon"><summary>23. Èske mwen bezwen bon koneksyon entènèt?</summary><div class="answer"><p>Wi. Eseye jwenn yon koneksyon entènèt ki estab. Si sa posib, chwazi yon kote ki trankil kote siyal la bon.</p></div></details>
-    <details data-category="patisipasyon"><summary>24. Èske mwen bezwen kreye yon kont Google pou antre nan seminè a?</summary><div class="answer"><p>Ou pa bezwen kreye yon kont espesyal davans. Lè òganizatè yo pataje lyen Google Meet la nan gwoup WhatsApp la, klike sou lyen an epi suiv etap ki parèt sou ekran ou pou antre nan reyinyon an. Eseye konekte kèk minit anvan lè seminè a.</p></div></details>
-    <details data-category="patisipasyon"><summary>25. Èske mwen ka envite yon zanmi?</summary><div class="answer"><p>Wi. Ou ka pataje lyen paj seminè a oswa lyen gwoup WhatsApp la ak moun ki ta renmen patisipe.</p></div></details>
-    <details data-category="patisipasyon"><summary>26. Kisa mwen dwe prepare anvan seminè a?</summary><div class="answer"><p>Prepare telefòn ou oswa òdinatè ou, verifye koneksyon entènèt ou, epi chèche yon kote ki trankil. Si ou kapab, mete aparèy ou sou chaj epi kenbe yon kaye oswa yon dokiman toupre ou pou ekri konsèy ak etap ou vle sonje.</p></div></details>
-    <details data-category="patisipasyon"><summary>27. Èske mwen ka poze kesyon pandan seminè a?</summary><div class="answer"><p>Wi, seminè a se yon okazyon pou aprann. Swiv fason animatè a ap bay patisipan yo posiblite pou poze kesyon pandan rankont lan.</p></div></details>
-
-    <details data-category="aprantisaj"><summary>28. Kisa mwen pral aprann pandan seminè a?</summary><div class="answer"><p>Ou pral dekouvri prensip ak demonstrasyon sou fason AI kapab ede ou kreye fotoshoot pwofesyonèl, afich piblisite ak videyo.</p></div></details>
-    <details data-category="aprantisaj"><summary>29. Èske n ap pale sou fotoshoot ak AI?</summary><div class="answer"><p>Wi. Youn nan sijè prensipal yo se fason pou sèvi ak AI pou prepare oswa kreye foto ki gen aparans fotoshoot pwofesyonèl.</p></div></details>
-    <details data-category="aprantisaj"><summary>30. Èske n ap aprann kreye afich piblisite?</summary><div class="answer"><p>Wi. Seminè a ap prezante fason AI kapab ede nan kreyasyon afich pou pwodwi, sèvis oswa aktivite.</p></div></details>
-    <details data-category="aprantisaj"><summary>31. Èske n ap aprann kreye videyo?</summary><div class="answer"><p>Wi. N ap dekouvri fason zouti AI kapab ede transfòme lide ak imaj an kontni videyo.</p></div></details>
-    <details data-category="aprantisaj"><summary>32. Èske mwen bezwen peye pou zouti AI yo?</summary><div class="answer"><p>Gen zouti AI ki ofri opsyon gratis, epi gen lòt ki gen fonksyon peye. Pandan demonstrasyon yo, suiv enfòmasyon sou zouti ak opsyon ki prezante yo.</p></div></details>
-    <details data-category="aprantisaj"><summary>33. Èske mwen pral vin ekspè nan AI apre seminè a?</summary><div class="answer"><p>Seminè a se yon premye etap pou dekouvri posiblite AI. Pou metrize zouti yo, w ap bezwen pratike, teste sa ou aprann yo epi kontinye fòme tèt ou. Objektif rankont lan se ba ou bon baz, egzanp konkrè ak lide ou kapab devlope apre sa.</p></div></details>
-    <details data-category="aprantisaj"><summary>34. Kisa mwen ka fè apre seminè a?</summary><div class="answer"><p>Ou kapab pratike sa ou dekouvri yo, eksplore fòmasyon SENORAX yo, epi kontinye devlope kapasite ou nan kreyasyon dijital.</p></div></details>
-    <details data-category="aprantisaj"><summary>35. Ki kote mwen ka jwenn fòmasyon CRÉER AVEC AI a?</summary><div class="answer"><p>Vizite platfòm SENORAX pou dekouvri fòmasyon ki disponib yo. Si ou bezwen detay sou enskripsyon oswa aksè, sèvi ak enfòmasyon kontak ak lyen ofisyèl SENORAX yo.</p></div></details>
-  </div>
-  <p id="empty" style="display:none;color:#777;text-align:center;padding:25px">Pa gen kesyon ki koresponn ak rechèch ou a. Eseye yon lòt mo.</p>
-
-  <h2 class="section-title">Kontakte nou ak dekouvri SENORAX</h2>
-<section class="links" aria-label="Lyen ofisyèl">
-    <a class="link-card" href="https://chat.whatsapp.com/KEztn1xUbhzDvfHjMMYwHo?mode=gi_t" target="_blank" rel="noopener">
-      <span class="num">01 · WHATSAPP</span>
-      <strong>Antre nan gwoup WhatsApp la</strong>
-      <span>Jwenn anons ak plis enfòmasyon sou seminè a.</span>
-    </a>
-    <a class="link-card" href="https://senelouisfrederique91-del.github.io/seminaire/" target="_blank" rel="noopener">
-      <span class="num">02 · SEMINÈ A</span>
-      <strong>Dekouvri seminè a</strong>
-      <span>Li prezantasyon seminè gratis CRÉER AVEC AI a.</span>
-    </a>
-    <a class="link-card" href="https://senelouisfrederique91-del.github.io/senorax/" target="_blank" rel="noopener">
-      <span class="num">03 · PLATFÒM NAN</span>
-      <strong>Dekouvri SENORAX</strong>
-      <span>Eksplore platfòm nan ak fòmasyon li yo.</span>
-    </a>
-  </section>
-</main>
-<footer><strong>SENORAX</strong><br>Aprann. Kreye. Devlope kapasite ou.<br><span>Kesyon ak repons pou ede ou dekouvri SENORAX ak seminè CRÉER AVEC AI.</span></footer>
-<script>
-const search=document.getElementById('search');
-const items=[...document.querySelectorAll('#faq details')];
-const buttons=[...document.querySelectorAll('.filter')];
-const count=document.getElementById('count');
-const empty=document.getElementById('empty');
-let category='tout';
-function update(){
- const q=search.value.toLocaleLowerCase('ht');
- let shown=0;
- items.forEach(item=>{
-  const matchCategory=category==='tout'||item.dataset.category===category;
-  const matchText=item.textContent.toLocaleLowerCase('ht').includes(q);
-  const visible=matchCategory&&matchText;
-  item.style.display=visible?'':'none';
-  if(visible)shown++;
- });
- count.textContent=shown+' kesyon';
- empty.style.display=shown?'none':'block';
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SENORAX REPLAY</title>
+<style>:root {
+  --ink: #0a1430;
+  --muted: #4a5572;
+  --blue: #1447c0;
+  --green: #0f9d6b;
+  --line: #dde3ef;
+  --bg: #fff;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
 }
-search.addEventListener('input',update);
-buttons.forEach(button=>button.addEventListener('click',()=>{
- buttons.forEach(b=>b.classList.remove('active'));
- button.classList.add('active');
- category=button.dataset.category;
- update();
-}));
-</script>
-</body>
-</html>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-width: 280px; }
+#root { min-height: 100dvh; display: flex; flex-direction: column; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+img { display: block; max-width: 100%; }
+.container { width: 100%; max-width: 960px; margin-inline: auto; padding-inline: 20px; }
+main { flex: 1; }
 
+.header { border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding-block: 10px; }
+.brand { font-weight: 800; text-decoration: none; }
+.brand span { color: var(--blue); }
+nav { display: flex; gap: 18px; }
+nav a { padding: 10px 0; text-decoration: none; color: var(--muted); border-bottom: 3px solid transparent; }
+nav a.active { color: var(--ink); border-color: var(--green); }
 
+.hero { padding-block: 56px; max-width: 760px; }
+.hero-name { font-weight: 800; color: var(--blue); padding-left: 12px; border-left: 5px solid var(--green); margin-bottom: 20px; }
+h1 { font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.12; letter-spacing: -0.025em; text-wrap: balance; }
+.lead { font-size: 1.125rem; color: var(--muted); margin-block: 20px 32px; max-width: 34em; }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 56px; padding: 14px 28px; border-radius: 10px; background: var(--blue); color: #fff; font-weight: 700; font-size: 1.1rem; text-align: center; text-decoration: none; }
+.button:hover { background: #0e3698; }
+.button-small { min-height: 48px; font-size: 1rem; width: 100%; }
+.text-link { display: block; width: fit-content; margin-top: 20px; padding-block: 8px; color: var(--blue); font-weight: 600; }
 
+.replays { padding-block: 36px 56px; }
+.replays h1 { margin-bottom: 28px; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.card { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.thumb { display: block; aspect-ratio: 16 / 9; background: var(--ink); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.card-body { padding: 16px; display: grid; gap: 12px; }
+.card h2 { font-size: 1.2rem; }
+.footer { padding-block: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
 
+@media (max-width: 599px) { .hero .button { width: 100%; } }
+@media (min-width: 600px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+</style></head><body>
+<header class="header"><div class="container header-inner"><span class="brand">SENORAX <span>REPLAY</span></span></div></header>
+<main class="container">
+<section class="hero"><p class="hero-name">SENORAX REPLAY</p><h1>Retrouvez les retransmissions de nos séminaires</h1>
+<p class="lead">Accédez facilement aux vidéos des séminaires SENORAX et revivez les enseignements à votre rythme.</p>
+<a class="button" href="https://www.youtube.com/@coachfrederique?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Gade retransmisyon seminè a</a></section>
+<section class="replays"><h1>Tout séminè yo</h1><div class="grid">
+<article class="card"><a class="thumb" href="https://youtu.be/n2kt_MgqPBU?si=Izdq_WQ2bMZQdmPb" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/n2kt_MgqPBU/hqdefault.jpg" alt="Miniature de Replay 1"></a><div class="card-body"><h2>Replay 1</h2><a class="button button-small" href="https://youtu.be/n2kt_MgqPBU?si=Izdq_WQ2bMZQdmPb" target="_blank" rel="noopener noreferrer">Gade videyo a</a></div></article>
+<article class="card"><a class="thumb" href="https://youtu.be/tWc-n9_Krps?si=KjkpI_v0qk6s-IqJ" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/tWc-n9_Krps/hqdefault.jpg" alt="Miniature de Replay 2"></a><div class="card-body"><h2>Replay 2</h2><a class="button button-small" href="https://youtu.be/tWc-n9_Krps?si=KjkpI_v0qk6s-IqJ" target="_blank" rel="noopener noreferrer">Gade videyo a</a></div></article>
+<article class="card"><a class="thumb" href="https://youtu.be/gX1qEjxLDZQ?si=vL_UqLysAPmVaJk0" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/gX1qEjxLDZQ/hqdefault.jpg" alt="Miniature de Replay 3"></a><div class="card-body"><h2>Replay 3</h2><a class="button button-small" href="https://youtu.be/gX1qEjxLDZQ?si=vL_UqLysAPmVaJk0" target="_blank" rel="noopener noreferrer">Gade videyo a</a></div></article>
+<article class="card"><a class="thumb" href="https://youtu.be/XvgZLGtznWE?si=njbi67vQjfbmdHCf" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/XvgZLGtznWE/hqdefault.jpg" alt="Miniature de Replay 4"></a><div class="card-body"><h2>Replay 4</h2><a class="button button-small" href="https://youtu.be/XvgZLGtznWE?si=njbi67vQjfbmdHCf" target="_blank" rel="noopener noreferrer">Gade videyo a</a></div></article>
+</div></section>
+</main><footer class="container footer">SENORAX REPLAY</footer></body></html>
